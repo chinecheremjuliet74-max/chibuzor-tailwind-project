@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my tailwind project</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+     crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <link rel="stylesheet" href="./CSS/output.css">
+    
+</head>
+<body class="bg-slate-950 text-white font-sans max-h-full">
+
+<!-----------================================================--HEADER SECTION==================-------------------------===-->
+
+    <header class=" bg-slate-900 h-18 w-full border-b border-white/10 sticky top-0 z-50">
+
+        <nav class=" max-w-7x1 mx-auto flex item-center justify-between px-6 py-5">
+
+            <div class=" flex  gap-2">
+                <div  class="w-8 h-8 rounded-lg bg-[#3b82f6] flex items-center justify-center">
+                    <i class="fa-solid fa-bolt"></i>
+                </div>
+                <h1 class="font-bold text-x1">Nexus</h1>
+            </div>
+
+            <ul class="hidden md:flex  gap-10 text-gray-300">
+                <li>
+                    <a href="#home" class="hover:text-[#3b82f6] transition">Home</a>
+                </li>
+
+                <li>
+                    <a href="#service" class="hover:text-[#3b82f6] transition"> Services </a>
+                </li>
+
+                <li>
+                    <a href="#about" class="hover:text-[#3b82f6] transition">About</a>
+                </li>
+
+                <li>
+                    <a href="#class" class="hover:text-[#3b82f6] transition">Contact</a>
+                </li>
+                
+            </ul>
+
+            <button class=" bg-[#3b82f6] hover:bg-blue-700 px-6 py-2 rounded-lg font-semibold ">Get started</button>
+
+            <div id="mobilemenu" class=" lg:hidden  md: px-4 py-1 rounded-lg bg-slate-800 ">
+                <button>
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+     <!--------------=======----HERO SECTION-------------===========----------------------====-->
+    <main>
+        <section id="hero" class=" max-w-7x1 mx-auto px-6 py-20">
+            <div class=" grid md:grid-cols-2 gap-14 items-center">
+
+                <div>
+                    <h1 class="text-5xl md:text-6xl font-bold leading-tight">
+                        Bulid Your <span class="text-[#3b82f6]"> Digtial </span> Future</h1>
+
+                    <p class="text-gray-400 text-lg mt-6 leading-8 ">
+                        Transform your business with cutting-edge solution that drive growth and innovation in the digital landscape.</p>
+
+                    <div class=" flex gap-5 mt-10">
+                        <button class="btn2 bg-[#3b82f6] hover:bg-blue-950 scale-105 transition duration-300 px-7 py-3 rounded-lg font-semibold" 
+                        >Start Your Journey</button>
+
+                        <button class="border border-[#4f4e50] text-[#f4f4f5] hover:bg-[#ac57fc] hover:text-white transition duration-300 px-7 py-3 rounded-lg">
+                        Learn More </button>
+                    </div>
+
+                </div>
+
+                 <div>
+                <img src="./CSS/hero-image.png" alt="hero-image" class="rounded-lg shadow-2x1 w-full h-112.5 object-center object-cover">
+            </div>
+                
+            </div>
+
+        </section>
+
+    <!--------OUR SERVICE SECTION================================-->
+
+        <section id="Services" class="py-20 bg-[#152032]">
+            <div class="max-w-7x1 mx-auto px-6">
+
+                <div class="text-center mb-14">
+                    <h2 class="md:text-5x1 font-bold mb-4 text-4xl">
+                        Our Services
+                    </h2>
+
+                    <p class="text-gray-400 mt-4 text-lg">
+                        We provide comprehensive solution to help your business thrive in the digital age.
+                    </p>
+                </div>
+
+                <div class=" grid md:grid-cols-3 gap-8 mt-16">
+            
+                    <div class="bg-[#152032] border border-[#4f4e50] shadow-lg  p-8 rounded-2xl hover:translate-y-2 transition duration-300">
+
+                        <div class="w-8 h-8 bg-[#3b82f6] rounded-lg flex items-center justify-center text-xl"><i class="fa-solid fa-code"></i></div>
+
+                        <h4 class="text-2xl font-bold mt-6">Web Development</h4>
+
+                        <p class="text-gray-400 mt-4 leading-7">custom websites and web applications built with modern technologies for optimal perfermance.</p>
+                    </div>
+
+                    <div class=" border border-[#4f4e50] shadow-lg p-8 rounded-2xl hover:translate-y-2 transition duration-300">
+
+                        <div class="w-8 h-8 bg-[#22c55e] rounded-lg flex items-center justify-center text-xl"><i class="fa-solid fa-mobile-screen"></i></div>
+
+                        <h4 class="text-2xl font-bold mt-6">Mobile Apps</h4>
+
+                        <p class="text-gray-400 mt-4 leading-7">Native and cross-platform mobile applications that deliver exceptional user experiences.</p>
+                    </div>
+
+                    <div class=" border border-[#4f4e50] shadow-lg p-8 rounded-2xl hover:translate-y-2 transition duration-300">
+
+                        <div class="w-8 h-8 bg-[#a855f7] rounded-lg flex items-center justify-center text-xl"><i class="fa-solid fa-chart-line"></i></div>
+
+                        <h4 class="text-2xl font-bold mt-6" >Digital Marketing</h4>
+
+                        <p class="text-gray-400 mt-4 leading-7">Stratagic marketng campaigns that boost your online presence and drive conversions. </p>
+
+                    </div>
+
+                </div>
+                
+            </div>
+
+        </section>
+<!---------------------------ABOUT SECTION======================================-->
+
+        <section id="about" class=" bg-slate-900  py-24">
+
+            <div class=" max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-14 items-center ">
+               
+                <div>
+                    <img src="/CSS/about-image.png" alt="about-image" class=" rounded-2xl">
+                </div>
+
+                <div >
+                    <h2 class=" text-5xl font-bold "> About Nexus</h2>
+
+                    <p class="  text-gray-400 mt-6 leading-8 text-lg">We are forward-thinking technology company dedicated to helping businesses
+                        navigate the digital transformation journey. with years of experience
+                        and a passion for innovation, we deliver solutions that matter.
+                    </p>
+
+                    <div class=" flex gap-14 mt-10 ">
+
+                        <div>
+                            <h3 class=" text-4xl font-bold text-[#3b82f6]">
+                            150+</h3>
+
+                            <p class="text-gray-400 mt-2">
+                                Project Completed
+                            </p>
+
+                        </div>
+
+                         <div>
+                            <h3 class=" text-4xl font-bold text-[#22c55e]">
+                            98%</h3>
+
+                            <p class="text-gray-400 mt-2">
+                                Client Satisfaction
+                            </p>
+
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+<!---================CONTACT SECTION=======================================-->
+
+        <section id=" Contact" class="py-24 bg-[#152032]" >
+            <div class="max-w-6xl mx-auto px-6">
+
+                <div class=" text-center">
+                    <h3 class="text-5xl font-bold "> Get In Touch </h3>
+
+                    <p class="text-gray-400 mt-5 text-lg"> Ready to start your project? Let's discuss how we can help you achive your goals.</p>
+
+                </div>
+                
+                <div class="bg-[#1b2536] border border-[#3b3b3b] shadow-lg p-10 mt-16 grid md:grid-cols-2 gap-10 rounded-2xl ">
+
+                    <div class=" space-y-1 text-gray-300">
+
+                        <p> <i class="fa-solid fa-envelope text-xl  mb-4 text-blue-500 py-3 rounded-[10px]"></i> hello@nexus.com</p>
+
+                        <p> <i class="fa-solid fa-phone text-xl  mb-4 text-blue-500 py-3 rounded-[10px]"></i> +(555) 123-4567</p>
+
+                        <p> <i class="fa-solid fa-location-dot text-xl  mb-4 text-blue-500 py-3 rounded-[10px]"></i> 123 Business Ave, Tech City</p>
+
+                    </div>
+                    
+                    <form class=" space-y-5">
+                        <input type="text" placeholder="Your Name" class=" w-full bg-[#2e3b50] border border-slate-700 text-xl rounded-lg px-4 py-3 focus:outline-none focus:border-[#3b82f6] mb-4">
+                        
+                        <input type="text" placeholder="Your Email" class=" w-full bg-[#2e3b50] border border-slate-700 text-xl rounded-lg px-5 py-4 outline-none focus:border-[#3b82f6] mb-4">
+                        
+                        <textarea name="massage" id="Your Massage" rows="4" placeholder="Your Massage" class=" w-full p-4 bg-[#2e3b50] border border-slate-700 text-xl rounded-lg px-6 py-3 focus:outline-none focus:border-[#3b82f6] mb-4"></textarea>
+                        
+                        <div>
+                            <button class="bg-[#3b82f6] hover:scale-105 transition duration-300 w-full px-6 py-3 rounded-lg font-semibold">
+                                send message
+                                </button>
+                        </div>
+
+                    </form>
+
+                </div>
+
+                
+            </div>
+        </section>
+
+    </main>
+ <!==--------------=========FOOTER SECTION--------==============================>
+
+    <footer class="bg-[#1c2636] border border-[#313131]  shadow-lg py-6">
+
+        <div class=" max-w-7x mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+
+            <div class=" flex items-center gap-2">
+                <div class=" w-8 h-8 rounded-lg bg-[#3b82f6] flex items-center justify-center"><i class="fa-solid fa-bolt"></i></div>
+
+                <h1>Nexus</h1>
+            </div>
+
+            <div>
+                <p class=" text-xl text-gray-400">
+                &copy; 2024 Nexus All rights reserved.</p>
+            </div>
+
+            <div class=" flex gap-4 text-gray-400  ">
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-linkedin"></i>
+                <i class="fa-brands fa-github"></i>
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+    --color-pri-col :#0f172a;
+    --color-blue shade :#152032;
+    --color-light blue :#3b82f6;
+    --color-purple :#a855f7;
+    --color-green :#22c55e;
+    --animate-turn:rotate 3s ease-in-out 2s infinite;
+    --breakpoint-3x1: 104rem;
+}
